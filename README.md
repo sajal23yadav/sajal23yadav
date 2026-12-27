@@ -13,7 +13,7 @@ Hybrid search, a learned reranker and three judges. If a quote can't be found in
 <td valign="top"><a href="https://github.com/sajal23yadav/truck-loading-engine"><img src="assets/truck.png" alt="Truck loading engine"></a><br>
 3D packing that respects delivery order, axle limits after every stop, and braking. Part of my research at BITS Pilani. <a href="https://sajal-truck-loader.vercel.app">Live demo</a>. <b>Python, NumPy</b></td>
 <td valign="top"><a href="https://github.com/sajal23yadav/crimecast"><img src="assets/crimecast.png" alt="CrimeCast"></a><br>
-Forecasts crime risk on a synthetic city, plans patrols, then measures how that plan would skew its own data. <b>Python, LightGBM, PyTorch</b></td>
+Tested on 996,287 real UK police records. Its chosen 5% of the map held 21.5% of the next month's burglaries, 76% more than last month's map. <b>Python, LightGBM, PyTorch</b></td>
 </tr>
 <tr>
 <td valign="top"><a href="https://github.com/sajal23yadav/campus-marketplace"><img src="assets/marketplace.png" alt="Campus Marketplace"></a><br>
