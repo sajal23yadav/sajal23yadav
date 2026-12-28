@@ -7,7 +7,7 @@ I build software for problems where a wrong answer costs something: a misplaced 
 <td width="50%" valign="top"><a href="https://github.com/sajal23yadav/helixmap"><img src="assets/helixmap.png" alt="HelixMap"></a><br>
 Places millions of DNA fragments on a genome and finds mutations and resistance genes. Agrees with the standard tool, BWA, on 99.9% of confident placements. <b>Java, no dependencies</b></td>
 <td width="50%" valign="top"><a href="https://github.com/sajal23yadav/claimcheck"><img src="assets/claimcheck.png" alt="ClaimCheck"></a><br>
-Hybrid search, a learned reranker and three judges. If a quote can't be found in the paper, the verdict is withdrawn. <b>Python, PyTorch, FastAPI, LLM APIs</b></td>
+Searches PubMed Central live and shows the sentences for and against a claim, read by a PubMedBERT I fine-tuned. The README says where it still fails. <b>Python, PyTorch, ONNX, FastAPI</b></td>
 </tr>
 <tr>
 <td valign="top"><a href="https://github.com/sajal23yadav/truck-loading-engine"><img src="assets/truck.png" alt="Truck loading engine"></a><br>
